@@ -1,0 +1,54 @@
+[build-system]
+requires = [
+    "setuptools>=80",
+    "setuptools-scm>=8"
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lineas"
+dynamic = [
+    "version"
+]
+description = ""
+authors = [
+    { name = "Alfonso Sánchez Rodríguez", email = "alfonsosr.personal@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "numpy",
+    "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = [
+    "src"
+]
+
+[tool.setuptools_scm.scm.git]
+pre_parse = "fail_on_missing_submodules"
+describe_command = "git describe --dirty --tags --long --exclude *js*"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "setuptools-scm>=8",
+    "mypy"
+]
+
+[project.scripts]
+lineas = "lineas.cli:lineas_cli"
+
+[tool.mypy]
+mypy_path = "src"
+check_untyped_defs = true
+disallow_any_generics = true
+ignore_missing_imports = true
+no_implicit_optional = true
+show_error_codes = true
+strict_equality = true
+warn_redundant_casts = true
+warn_return_any = true
+warn_unreachable = true
+warn_unused_configs = true
+no_implicit_reexport = true

@@ -1,0 +1,14 @@
+.vscode
+*egg-info*
+*cache*
+*.bkp
+*.dtmp
+*.ipynb_checkpoints
+.vscode
+tmp
+
+# TMP
+src/nastro
+docs
+tests
+.github/workflows

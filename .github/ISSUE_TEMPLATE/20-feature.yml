@@ -1,0 +1,25 @@
+name: Features & Enhancements
+description: Bumps minor version
+title: "[F&E]: "
+labels: "type: feature"
+
+body:
+  - type: textarea
+    attributes:
+      label: Description
+      placeholder: Your text here
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: lineas version
+      description: Which version of lineas are you using?
+      placeholder: x.y.z
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Additional context & Suggestions
+      placeholder: Your text here
+    validations:
+      required: false
